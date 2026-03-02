@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Druk Wide Bold';
+  src: url('/DrukWideBold.woff') format('woff');
+  font-weight: bold;
+  font-style: normal;
+}
+
+:root {
+  background-color: #cfc1ae;
+  color: #141414;
+}
+
+body {
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+}
