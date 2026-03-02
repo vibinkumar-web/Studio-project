@@ -16,7 +16,7 @@ const IntroSection = () => {
             </div>
             <div className="p-0">
                 <img
-                    src="/img/hero.jpg"
+                    src="/img/img1.jpg"
                     alt="Studio Hero"
                     className="w-full h-full object-cover rounded-[30px]"
                 />

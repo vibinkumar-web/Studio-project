@@ -4,9 +4,9 @@ const Portfolio = () => {
     const items = [
         { src: '/img/s1.jpg', span: 'col-span-4 row-span-1' },
         { src: '/img/s2.jpg', span: 'col-span-4 row-span-1' },
-        { src: '/img/p2.jpg', span: 'col-span-4 row-span-2' },
-        { src: '/img/w1.jpg', span: 'col-span-8 row-span-1' },
-        { src: '/img/p1.jpg', span: 'col-span-12 row-span-1' },
+        { src: '/img/pt1.jpg', span: 'col-span-4 row-span-2' },
+        { src: '/img/dwn1.jpg', span: 'col-span-8 row-span-1' },
+        { src: '/img/dwn2.jpg', span: 'col-span-12 row-span-1' },
     ];
 
     return (

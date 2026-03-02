@@ -13,7 +13,7 @@ const About = () => {
             </section>
 
             <section className="flex flex-col md:flex-row justify-between px-[60px] gap-[30px] mb-[100px]">
-                {['v1.jpg', 'v2.jpg', 'v3.jpg'].map((img, i) => (
+                {['l1.jpg', 'l2.jpg', 'dwn3.jpg'].map((img, i) => (
                     <img
                         key={i}
                         src={`/img/${img}`}

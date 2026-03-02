@@ -7,8 +7,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        'studio-black': '#141414',
-        'studio-beige': '#cfc1ae',
+        'studio-bg': '#0a0a0a',
+        'studio-surface': '#1a1a1a',
+        'studio-text': '#f4f4f5',
+        'studio-muted': '#a1a1aa',
+        'studio-accent': '#c4a47c',
       },
       fontFamily: {
         'druk': ['Druk Wide Bold', 'sans-serif'],

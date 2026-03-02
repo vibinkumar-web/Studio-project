@@ -1,6 +1,14 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-studio-bg: #000000;
+  --color-studio-surface: #111111;
+  --color-studio-text: #ffffff;
+  --color-studio-muted: #e4e4e7;
+  --color-studio-accent: #c4a47c;
+  --font-druk: 'Druk Wide Bold', sans-serif;
+  --font-outfit: 'Outfit', sans-serif;
+}
 
 @font-face {
   font-family: 'Druk Wide Bold';
@@ -10,14 +18,16 @@
 }
 
 :root {
-  background-color: #cfc1ae;
-  color: #141414;
+  background-color: var(--color-studio-bg);
+  color: var(--color-studio-text);
 }
 
 body {
   margin: 0;
   font-family: 'Outfit', sans-serif;
   overflow-x: hidden;
+  font-weight: 500;
+  -webkit-font-smoothing: antialiased;
 }
 
 #root {

@@ -1,25 +1,27 @@
-import React from 'react'
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import IntroSection from './components/IntroSection'
-import About from './components/About'
-import Services from './components/Services'
-import Portfolio from './components/Portfolio'
-import Footer from './components/Footer'
+import React, { useEffect } from 'react'
+import LuxuryNavbar from './components/LuxuryNavbar'
+import LuxuryHero from './components/LuxuryHero'
+import StudioPhilosophy from './components/StudioPhilosophy'
+import MasonryGallery from './components/MasonryGallery'
+import ExpandedProjects from './components/ExpandedProjects'
+import LuxuryFooter from './components/LuxuryFooter'
 import './index.css'
 
 function App() {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
-    <div className="min-h-screen bg-studio-beige text-studio-black selection:bg-studio-black selection:text-studio-beige">
-      <Navbar />
+    <div className="bg-studio-bg text-studio-text selection:bg-studio-accent selection:text-studio-bg font-outfit overflow-x-hidden">
+      <LuxuryNavbar />
       <main>
-        <Hero />
-        <IntroSection />
-        <About />
-        <Services />
-        <Portfolio />
+        <LuxuryHero />
+        <StudioPhilosophy />
+        <MasonryGallery />
+        <ExpandedProjects />
       </main>
-      <Footer />
+      <LuxuryFooter />
     </div>
   )
 }
